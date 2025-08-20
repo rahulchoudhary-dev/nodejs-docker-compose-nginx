@@ -1,0 +1,27 @@
+services:
+ myapp1:
+    build: .
+    container_name: myapp-container_name
+    ports:
+      - "5051:8080"
+    command: npm run dev
+    volumes:
+      - ./:/app
+      - /app/node_modules
+    environment:
+      - myapp=myapp1
+
+ mypp2:
+    build: .
+    container_name: myapp-container_name2
+    ports:
+      - "5052:8080"
+    command: npm run dev
+    volumes:
+      - ./:/app
+      - /app/node_modules
+    environment:
+      - myapp=myapp2
+
+    
+

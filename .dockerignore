@@ -1,0 +1,19 @@
+# Ignore Node.js modules
+node_modules/
+
+# Ignore log files
+*.log
+
+# Ignore environment variables files
+.env*
+
+# Ignore Git-related files
+.git/
+.gitignore
+
+# Ignore build artifacts
+build/
+dist/
+
+# Exclude a specific file from a general exclusion
+!build/important_file.txt
